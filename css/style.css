@@ -1,0 +1,24 @@
+body{
+    text-align: center;
+    font-size: 1.25rem;
+    background-color: rgb(202, 177, 130);
+    color: black;
+}
+
+
+a:hover{
+    transition: ease;  
+    transition-duration: 1s;
+    background-color: transparent;
+    border-radius: 16px;
+   color: rgb(31, 17, 228);
+}
+
+img, neuro, planta{
+    width: 330px;
+    height: 250px;
+}
+
+
+
+
